@@ -3,36 +3,183 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TruWorlds – The Roblox Alternative | Gameplay, Memes &amp; Shirts</title>
-
-  <link rel="canonical" href="https://eclipseinteractives.com/images/truworlds">
-
-  <meta name="description" content="TruWorlds is a Roblox alternative from Eclipse Interactives. Explore TruWorlds gameplay, TruWorlds memes, TruWorlds shirts, and more.">
-  <meta name="keywords" content="truworlds, tru worlds, roblox alternative, games like roblox, truworlds memes, truworlds gameplay, truworlds shirts, truworlds merch, truworlds game, eclipse interactives, sandbox game, user generated games">
+  <title>TruWorlds: A Roblox Alternative | Gameplay, Memes &amp; Merch</title>
+  <meta name="description" content="TruWorlds is a sandbox game from Eclipse Interactives where players build and share their own worlds. Watch gameplay, browse memes, and shop official shirts.">
+  <link rel="canonical" href="https://eclipseinteractives.com/truworlds">
   <meta name="author" content="Eclipse Interactives">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TruWorlds">
-  <meta property="og:title" content="TruWorlds – The Roblox Alternative">
-  <meta property="og:description" content="TruWorlds gameplay, memes, shirts and more.">
-  <meta property="og:url" content="https://eclipseinteractives.com/images/truworlds">
+  <meta property="og:title" content="TruWorlds: A Roblox Alternative">
+  <meta property="og:description" content="Build, play and share worlds in TruWorlds. Gameplay, memes and official shirts.">
+  <meta property="og:url" content="https://eclipseinteractives.com/truworlds">
+  <!-- TODO: upload this image to your own site and replace the GitHub URL (here, in twitter:image, in JSON-LD and in the <img> below) -->
   <meta property="og:image" content="https://raw.githubusercontent.com/MurphySheppard/truworlds-goldenlol/main/truworlds-gameplay-shirt-meme-cool-roblox-popular.png">
-
+  <meta property="og:image:alt" content="TruWorlds gameplay screenshot with community meme and shirt designs">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TruWorlds – The Roblox Alternative">
-  <meta name="twitter:description" content="TruWorlds gameplay, memes, shirts and more.">
+  <meta name="twitter:title" content="TruWorlds: A Roblox Alternative">
+  <meta name="twitter:description" content="Build, play and share worlds in TruWorlds. Gameplay, memes and official shirts.">
   <meta name="twitter:image" content="https://raw.githubusercontent.com/MurphySheppard/truworlds-goldenlol/main/truworlds-gameplay-shirt-meme-cool-roblox-popular.png">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://eclipseinteractives.com/#org",
+        "name": "Eclipse Interactives",
+        "url": "https://eclipseinteractives.com/"
+      },
+      {
+        "@type": "VideoGame",
+        "name": "TruWorlds",
+        "url": "https://eclipseinteractives.com/truworlds",
+        "description": "TruWorlds is a sandbox game where players build, play and share their own worlds.",
+        "genre": ["Sandbox", "User-generated content"],
+        "gamePlatform": "[Web / PC / Mobile: edit this]",
+        "image": "https://raw.githubusercontent.com/MurphySheppard/truworlds-goldenlol/main/truworlds-gameplay-shirt-meme-cool-roblox-popular.png",
+        "publisher": { "@id": "https://eclipseinteractives.com/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is TruWorlds?",
+            "acceptedAnswer": { "@type": "Answer", "text": "TruWorlds is a sandbox game from Eclipse Interactives where players build and share their own worlds and games." }
+          },
+          {
+            "@type": "Question",
+            "name": "How is TruWorlds different from Roblox?",
+            "acceptedAnswer": { "@type": "Answer", "text": "[Edit this: name two or three real differences, such as creator tools, revenue share, or community rules.]" }
+          },
+          {
+            "@type": "Question",
+            "name": "Is TruWorlds free to play?",
+            "acceptedAnswer": { "@type": "Answer", "text": "[Edit this: state pricing accurately.]" }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    html, body { margin: 0; padding: 0; height: 100%; background: #000; }
-    body { display: flex; align-items: center; justify-content: center; }
-    img { max-width: 100%; max-height: 100vh; object-fit: contain; display: block; }
+    :root {
+      --bg: #000000;
+      --surface: #161616;
+      --text: #f2eee3;
+      --muted: #b5b5b5;
+      --accent: #ffc247;
+      --link: #ffd987;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 1.0625rem/1.65 "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    }
+    a { color: var(--link); }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+    header.hero { padding: 3rem 0 2rem; }
+    h1 {
+      font: 800 clamp(2.5rem, 8vw, 5.5rem)/1 "Arial Black", "Helvetica Neue", Impact, sans-serif;
+      letter-spacing: -0.03em; margin: 0 0 1rem;
+    }
+    .lede { max-width: 38rem; color: var(--muted); font-size: 1.2rem; margin: 0 0 1.5rem; }
+    .btns { display: flex; flex-wrap: wrap; gap: .75rem; }
+    .btn {
+      display: inline-block; padding: .8rem 1.4rem; border-radius: .4rem; font-weight: 700;
+      text-decoration: none; border: 2px solid var(--accent); color: var(--accent);
+    }
+    .btn.primary { background: var(--accent); color: #000000; }
+    .shot { margin: 0; position: relative; height: 100vh; height: 100svh; background: #000; }
+    .shot img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .scroll {
+      position: absolute; left: 50%; bottom: 1.25rem; transform: translateX(-50%);
+      background: rgba(0,0,0,.8); color: var(--text); text-decoration: none;
+      padding: .5rem 1.1rem; border-radius: 2rem; font-size: .95rem;
+    }
+    section { padding: 2.5rem 0; max-width: 44rem; }
+    h2 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .75rem; }
+    .cols { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); max-width: none; }
+    .cols h3 { margin: 0 0 .4rem; font-size: 1.25rem; color: var(--accent); }
+    details { background: var(--surface); border-radius: .5rem; padding: .9rem 1.1rem; margin-bottom: .6rem; }
+    summary { cursor: pointer; font-weight: 700; }
+    details p { margin: .6rem 0 0; color: var(--muted); }
+    footer { border-top: 1px solid #2a2a2a; padding: 1.5rem 0 3rem; color: var(--muted); font-size: .9rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
-  <img
-    src="https://raw.githubusercontent.com/MurphySheppard/truworlds-goldenlol/main/truworlds-gameplay-shirt-meme-cool-roblox-popular.png"
-    alt="TruWorlds – Roblox alternative gameplay, memes and shirts">
+  <figure class="shot">
+    <img
+      src="https://raw.githubusercontent.com/MurphySheppard/truworlds-goldenlol/main/truworlds-gameplay-shirt-meme-cool-roblox-popular.png"
+      alt="TruWorlds gameplay screenshot with community meme and shirt designs"
+      width="1200" height="675" fetchpriority="high">
+    <a class="scroll" href="#intro">Scroll for more</a>
+  </figure>
+
+  <header class="hero" id="intro">
+    <div class="wrap">
+      <h1>TruWorlds</h1>
+      <p class="lede">A Roblox alternative from Eclipse Interactives. Build your own worlds, play what others make, and share it all with friends.</p>
+      <div class="btns">
+        <a class="btn primary" href="#play">Play TruWorlds</a>
+        <a class="btn" href="#shirts">Shop shirts</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>What is TruWorlds?</h2>
+      <p>TruWorlds is a sandbox game where players create their own worlds and games, then share them with a community. If you are looking for games like Roblox with a different approach, TruWorlds is built by <a href="https://eclipseinteractives.com/">Eclipse Interactives</a> for creators and players who want more say in what they build.</p>
+      <p>[Edit this: add two or three sentences on what makes TruWorlds unique, such as its creator tools, art style, or community rules.]</p>
+    </section>
+
+    <div class="cols">
+      <section id="play">
+        <h3>TruWorlds gameplay</h3>
+        <p>[Edit this: describe what players do, with 2-3 specifics such as building, exploring, and multiplayer.] Watch the latest TruWorlds gameplay videos below.</p>
+        <!-- Embed a YouTube video here with a descriptive title -->
+      </section>
+      <section id="memes">
+        <h3>TruWorlds memes</h3>
+        <p>The TruWorlds community turns its funniest moments into memes. Browse the best ones and send in your own.</p>
+        <p><a href="/truworlds/memes">See TruWorlds memes</a></p>
+      </section>
+      <section id="shirts">
+        <h3>TruWorlds shirts</h3>
+        <p>Official TruWorlds shirts and merch for players and fans. [Edit this: add sizes, materials and shipping.]</p>
+        <p><a href="/truworlds/shirts">Shop TruWorlds shirts</a></p>
+      </section>
+    </div>
+
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+      <details>
+        <summary>What is TruWorlds?</summary>
+        <p>TruWorlds is a sandbox game from Eclipse Interactives where players build and share their own worlds and games.</p>
+      </details>
+      <details>
+        <summary>How is TruWorlds different from Roblox?</summary>
+        <p>[Edit this: name two or three real differences.]</p>
+      </details>
+      <details>
+        <summary>Is TruWorlds free to play?</summary>
+        <p>[Edit this: state pricing accurately.]</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>TruWorlds is made by <a href="https://eclipseinteractives.com/">Eclipse Interactives</a>. TruWorlds is not affiliated with or endorsed by Roblox Corporation.</p>
+    </div>
+  </footer>
 </body>
 </html>
